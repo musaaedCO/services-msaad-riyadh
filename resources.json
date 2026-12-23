@@ -1,0 +1,37 @@
+{
+  "topic": "خدمات مساعد في الرياض",
+  "slug": "services-msaad-riyadh",
+  "topics": [
+    "uae",
+    "riyadh",
+    "static-site",
+    "home-services",
+    "insulation",
+    "arabic",
+    "home-maintenance",
+    "kitchen-design",
+    "pest-control",
+    "github-pages",
+    "rtl",
+    "water-leak-detection",
+    "maintenance-checklist",
+    "hvac",
+    "chimney-cleaning"
+  ],
+  "sections": [
+    "خدمات مساعد في الرياض",
+    "نطاق الأعمال التخصصية وتصنيف المهام الفنية في الرياض",
+    "خطوات تقييم المنشأة وتنفيذ أعمال الصيانة الميدانية",
+    "تحديات البيئة المحلية في الرياض والأخطاء الشائعة وطرق المعالجة",
+    "العوامل المحددة لتكلفة الصيانة والخدمات الميدانية",
+    "الأسئلة الشائعة حول خدمات مساعد في الرياض",
+    "ما المعايير التي تحكم جودة خدمات مساعد في الرياض للمنازل والمنشآت؟",
+    "كيف تؤثر العوامل المناخية على جدول الصيانة الدورية في الرياض؟"
+  ],
+  "referenceUrl": "https://musaaed.com/sa/riyadh/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
